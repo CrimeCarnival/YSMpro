@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>有声喵 Pro - 专业录音工作台</title>
+    <meta
+      name="description"
+      content="有声喵 Pro 是面向有声书、广播剧和多角色配音制作的专业录音工作台，支持分句录制、快捷键操作、WAV 标记和批量导出。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <img src="../icon.png" alt="" />
+        <span>有声喵 Pro</span>
+      </a>
+      <div class="nav-links">
+        <a href="#workflow">工作流</a>
+        <a href="#features">功能</a>
+        <a href="#export">导出</a>
+      </div>
+      <a class="nav-cta" href="../dist/YSMpro_v2.1.exe">获取应用</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero section-dark">
+        <div class="hero-copy">
+          <p class="eyebrow">YSMpro v2.1</p>
+          <h1>为专业配音录制而生的桌面工作台。</h1>
+          <p class="lead">
+            从章节接入、分句录制到分轨导出，把有声书与广播剧制作中的重复操作压缩到一次按键。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="../dist/YSMpro_v2.1.exe">下载 Windows 版</a>
+            <a class="button button-secondary" href="#workflow">查看工作流</a>
+          </div>
+        </div>
+
+        <div class="hero-device" aria-label="有声喵 Pro 产品界面概览">
+          <div class="device-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="device-screen">
+            <div class="screen-panel panel-left">
+              <div class="chapter-line"></div>
+              <div class="chapter-line short"></div>
+              <div class="voice-card active">
+                <strong>野狼</strong>
+                <span>第 169 章 · 57 句</span>
+              </div>
+              <div class="voice-card">
+                <strong>丹尼尔男爵</strong>
+                <span>第 135 章 · 48 句</span>
+              </div>
+              <div class="voice-card">
+                <strong>灰衣老者</strong>
+                <span>第 150 章 · 35 句</span>
+              </div>
+            </div>
+            <div class="screen-panel panel-main">
+              <div class="waveform">
+                <i style="height: 26%"></i>
+                <i style="height: 54%"></i>
+                <i style="height: 38%"></i>
+                <i style="height: 76%"></i>
+                <i style="height: 46%"></i>
+                <i style="height: 88%"></i>
+                <i style="height: 35%"></i>
+                <i style="height: 64%"></i>
+                <i style="height: 42%"></i>
+                <i style="height: 70%"></i>
+                <i style="height: 30%"></i>
+                <i style="height: 58%"></i>
+              </div>
+              <div class="transport">
+                <button aria-label="录制"></button>
+                <button aria-label="播放"></button>
+                <button aria-label="保存"></button>
+                <button aria-label="导出"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="image-band">
+        <img src="../splash.png" alt="有声喵 Pro 启动画面" />
+      </section>
+
+      <section id="workflow" class="workflow">
+        <div class="section-heading">
+          <p class="eyebrow">一条线完成制作</p>
+          <h2>录一句，存一句，下一句。</h2>
+          <p>
+            面向长篇内容和多角色工程设计，减少查找文件、重命名、插入标记和反复导出的时间。
+          </p>
+        </div>
+        <div class="step-grid">
+          <article>
+            <span>01</span>
+            <h3>网页前端接入</h3>
+            <p>通过本地 WebSocket 接收章节、角色与台词信息，桌面端实时进入录制状态。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>快捷键录制</h3>
+            <p>录制、播放、删除、撤回、保存和导出都能绑定快捷键，手不用离开键盘。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>分句缓存</h3>
+            <p>每句录音写入缓存目录，保留当前制作进度，也便于后续调整与补录。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>带标记导出</h3>
+            <p>导出 WAV 时写入 cue/list 标记，章节与角色信息随音频进入后期流程。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="feature-split section-light">
+        <div>
+          <p class="eyebrow">专业但不复杂</p>
+          <h2>把常用控制压到一个安静界面里。</h2>
+        </div>
+        <div class="feature-list">
+          <div>
+            <h3>音频硬件设置</h3>
+            <p>输入、输出、采样率和缓冲区可独立配置，适配不同声卡与录音环境。</p>
+          </div>
+          <div>
+            <h3>角色维度管理</h3>
+            <p>当前 CV、章节和需录句数清晰呈现，适合多人分工或连续补录。</p>
+          </div>
+          <div>
+            <h3>波形级编辑</h3>
+            <p>对选区执行覆盖录制、删除和撤回，快速处理口误、空白与局部重录。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="export" class="export-panel">
+        <div class="export-copy">
+          <p class="eyebrow">交付更顺手</p>
+          <h2>自动命名，分轨输出，交给后期更清楚。</h2>
+          <p>
+            支持 WAV 与 MP3 输出，默认采用“章节_角色_CV”的命名方式；合并导出时也能写入章节标记，减少后期整理成本。
+          </p>
+        </div>
+        <div class="export-card" aria-label="导出格式示意">
+          <div class="file-row">
+            <span>WAV</span>
+            <strong>ch169_野狼_绘可.wav</strong>
+            <em>含标记</em>
+          </div>
+          <div class="file-row">
+            <span>MP3</span>
+            <strong>ch135_丹尼尔男爵_绘可.mp3</strong>
+            <em>轻量交付</em>
+          </div>
+          <div class="meter">
+            <b></b>
+          </div>
+          <p>缓存目录、文件命名和导出格式都可以在设置中调整。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="../start.png" alt="" />
+      <div>
+        <strong>有声喵 Pro</strong>
+        <span>专业录音工作台 v2.1</span>
+      </div>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

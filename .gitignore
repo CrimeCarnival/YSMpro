@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller output
+/build/
+/dist/
+
+# Local settings and recordings
+/yousheng_config.json
+/cache/
+*.wav
+*.mp3
+
+# Local environment
+.env
+Thumbs.db
+Desktop.ini
