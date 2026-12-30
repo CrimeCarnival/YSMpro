@@ -18,11 +18,11 @@ def app_dir():
     """Return the directory where user-writable app files should live."""
     if getattr(sys, 'frozen', False):
         return os.path.dirname(sys.executable)
-    return os.path.dirname(os.path.abspath(__file__))
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def resource_path(relative_path):
     """Return a bundled resource path that works in PyInstaller builds."""
-    base_dir = getattr(sys, '_MEIPASS', app_dir())
+    base_dir = getattr(sys, '_MEIPASS', os.path.join(app_dir(), 'assets'))
     return os.path.join(base_dir, relative_path)
 
 UI_SCALE_OPTIONS = [
@@ -346,7 +346,7 @@ class SponsorDialog(QDialog):
 class YoushengmiaoProUI(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("有声喵 - 专业录音工作台 v1.0_by 绘可 qq群：1061336495")
+        self.setWindowTitle("有声喵 - 专业录音工作台 v2.1_by 绘可 qq群：1061336495")
         icon_image = resource_path("icon.png")
         if os.path.exists(icon_image):
             self.setWindowIcon(QIcon(icon_image))

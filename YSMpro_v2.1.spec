@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['cv_server_test.py'],
+    ['desktop/cv_server_test.py'],
     pathex=[],
     binaries=[],
-    datas=[('icon.png', '.'), ('start.png', '.'), ('splash.png', '.'), ('wechat.png', '.'), ('alipay.png', '.')],
+    datas=[('assets/*.png', '.')],
     hiddenimports=[],
     hookspath=[],
     runtime_hooks=[],
@@ -28,5 +28,5 @@ exe = EXE(
     upx_exclude=[],
     runtime_tmpdir=None,
     console=False,
-    icon=['icon.ico'],
+    icon=['assets/icon.ico'],
 )
