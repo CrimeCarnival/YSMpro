@@ -1,13 +1,34 @@
-# 有声喵 Pro v2.1
+# 有声喵 Pro v2.3
 
 Windows 录音工作台与浏览器用户脚本配合使用。脚本从有声喵阅读页提取当前章节的台词、角色和 CV，发送到同一台电脑上的录音工作台。
 
 ## 安装与使用
 
-1. 登录有仓库访问权限的 GitHub 账号，在 [v2.1 发行页](https://github.com/CrimeCarnival/YSMpro/releases/tag/v2.1) 下载 `YSMpro_v2.1.zip`，解压到有写入权限的目录。也可以单独下载 EXE 和 `.user.js`。运行 EXE 无需安装 Python。
-2. 从浏览器扩展商店安装 Tampermonkey（篡改猴）。在扩展管理面板的「实用工具」中从文件导入 `yousheng-script-feeder.user.js`，确认启用「有声画本 CV 剧本输送机」v6.0。若浏览器提示需要允许用户脚本，在扩展设置中开启该权限。
-3. 启动 `YSMpro_v2.1.exe`，在设置中选择音频设备。打开或刷新 `www.youshengmiao.com/reader/book/` 下的剧本阅读页。
-4. 在「剧本输送机」面板点击「连接本地录音台」，看到「已连接」后点击「提取剧本并发送」。核对工作台显示的章节和台词，选择 CV 后开始录音。切换章节后展开面板重新推送。
+1. 将 `YSMpro_v2.3.zip` 解压到有写入权限的目录。关闭旧客户端，保留原配置。运行 EXE 无需 Python。访问 [已发布版本](https://github.com/CrimeCarnival/YSMpro/releases) 需要仓库权限，请以压缩包版本为准。
+2. 从浏览器扩展商店安装 Tampermonkey，在「实用工具」中导入包内的 `yousheng-script-feeder.user.js`，启用「有声画本 CV 剧本输送机」v6.2 并停用旧副本。新版需要在同站书架和阅读页运行；安装后刷新「我的书」。若浏览器要求允许用户脚本，在扩展设置中开启该权限。
+3. 启动 `YSMpro_v2.3.exe`，在设置中选择音频设备。从「我的书」点击作品卡片，进入剧本阅读页。
+4. 在「剧本输送机」点击「连接本地录音台」，看到「已连接」后点击「提取剧本并发送」。确认「已载入」的章节、句数和工作台一致，选择 CV 并录制。手动在浏览器换章后需重新推送。原 CV 不在本章时暂停录制，手动选择其他 CV 才会更改偏好。
+
+## 书名和连续录制
+
+- 书名取自打开的书卡，按作品编号记忆。首次从收藏夹直接进入可能没有书名。在工作台点击「填写书名」或「章节」（窄窗口显示书本图标）可以补填或更正。导出文件优先使用书名；未填写时用编号。缓存和分组按编号隔离，同名作品不合并。
+- 录完并保存当前 CV 本章全部台词后，可以「留在本章」「下一章」或「跳到我的下一章」。普通跳章使用网页原生下一章；按 CV 跳章会优先使用匹配的目录筛选，并核对正文台词。目录筛选为其他 CV 时请先清除或改为当前 CV。
+- 在「章节」或完成弹窗勾选「录完本章，自动跳到有当前 CV 台词的下一章」并保存，之后每次保存完本章最后一句会自动查找。默认关闭。录音仅存内存时会先询问。使用「导出」时的附带保存不会自动翻页。
+- 跳章只控制最后一次推送的标签页。查找期间请保持该标签页打开，不要手动切书或换章。查找可取消，每次最多检查 100 章。取消、末章或断开后，工作台保留原章，浏览器可能已翻页，请核对后重新推送。跨章录音保留在待导出列表中，退出前仍需导出。
+
+## v2.3 工作台
+
+- 默认使用深色「录音室」。左侧只列当前 CV 的台词，正文保留上下文。窄窗口会折叠左栏；切到「全剧本」可浏览所有台词。右上角切换浅色阅读主题，视图和主题会随配置保存。
+- 剧本行号表示当前位置，不是已完成数量。未录、录制中、待保存、已保存、仅内存、已导出分开显示。导出按钮的数字表示本次会话中所有作品和章节已保存待导出的句数。
+- 默认 R 开始或停止，Space 回听，Enter 保存并跳至下一句，↑ / ↓ 在当前 CV 的台词间移动，Ctrl+S 导出。可在设置里更改操作键。
+- 播放头在开头且没有选区时，「重录」替换整句，不保留旧尾音。点击波形中间或拖出选区后，按钮变为「补录」；从播放头向后覆盖，或只在选区内覆盖。Ctrl+Z 撤回当前句上一步。Delete 删除选区，删除整句需确认。
+
+## 录音保护
+
+- 录制中或有未保存编辑时，请先保存再推送。v6.2 脚本可向 v2.1.1 及更高版本的工作台推送，书名和连续跳章需搭配 v2.3；旧脚本没有作品标识，每次推送按独立单章处理。
+- 同一作品同一章有待导出的录音时，改词、插句、改角色或改派 CV 会被拦截。先导出旧稿，再推送新稿。原剧本里的不同 CV 可以分别录制、一起导出。
+- 核对工作台显示的书名和章节。默认按作品、角色、CV 分组导出。同名文件自动编号。缓存保留历次保存的 WAV，占用空间会增加，确认交付后再清理。缓存不等同于可恢复的工程。
+- 导出失败组保留在内存，可修复后重试。MP3 编码失败时会尝试另存 WAV。请在退出前完成导出。待导出时不能更换采样率，合并 WAV 需统一采样率及采样格式。
 
 脚本连接本机 `ws://127.0.0.1:8766`。连接失败时检查工作台的服务启动日志，确认只开了一个客户端。面板没有出现时，检查页面地址、脚本启用状态及站点访问权限。
 
@@ -17,11 +38,11 @@ Windows 录音工作台与浏览器用户脚本配合使用。脚本从有声喵
 
 | 路径 | 内容 |
 | --- | --- |
-| [desktop](desktop/) | PyQt5 工作台和 Python 依赖 |
+| [desktop](desktop/) | PyQt5 工作台、视图、音频处理和 Python 依赖 |
 | [userscript](userscript/yousheng-script-feeder.user.js) | Tampermonkey 脚本源码 |
-| [assets](assets/) | 图标、启动屏及赞赏图片 |
+| [assets](assets/) | 应用图标、赞赏图片及 Lucide 图标和许可 |
 | [promo](promo/index.html) | 产品介绍页 |
-| [YSMpro_v2.1.spec](YSMpro_v2.1.spec) | PyInstaller 单文件构建配置 |
+| [YSMpro_v2.3.spec](YSMpro_v2.3.spec) | PyInstaller 单文件构建配置 |
 
 在 Windows 上使用 64 位 Python 3.13，在仓库根目录执行以下 PowerShell 命令。
 
@@ -34,8 +55,8 @@ python -m venv .venv
 源码运行时使用仓库根目录下的个人配置。关闭工作台后可执行以下命令打包。
 
 ```powershell
-.\.venv\Scripts\python.exe -m PyInstaller --noconfirm YSMpro_v2.1.spec
-Compress-Archive -LiteralPath 'dist/YSMpro_v2.1.exe','userscript/yousheng-script-feeder.user.js','README.md' -DestinationPath 'dist/YSMpro_v2.1.zip'
+.\.venv\Scripts\python.exe -m PyInstaller --noconfirm --distpath dist/release-v2.3 YSMpro_v2.3.spec
+Compress-Archive -LiteralPath 'dist/release-v2.3/YSMpro_v2.3.exe','userscript/yousheng-script-feeder.user.js','README.md' -DestinationPath 'dist/release-v2.3/YSMpro_v2.3.zip'
 ```
 
 构建产物、个人配置和录音不纳入 Git。发布时将 EXE、用户脚本和 ZIP 作为 GitHub Release 附件。ZIP 不包含第三方浏览器扩展。

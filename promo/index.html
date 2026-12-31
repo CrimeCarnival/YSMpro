@@ -21,21 +21,22 @@
         <a href="#features">功能</a>
         <a href="#export">导出</a>
       </div>
-      <a class="nav-cta" href="https://github.com/CrimeCarnival/YSMpro/releases/tag/v2.1">获取应用</a>
+      <a class="nav-cta" href="https://github.com/CrimeCarnival/YSMpro/releases/latest">发行版本</a>
     </nav>
 
     <main id="top">
       <section class="hero section-dark">
         <div class="hero-copy">
-          <p class="eyebrow">YSMpro v2.1</p>
+          <p class="eyebrow">有声喵 Pro · Windows</p>
           <h1>为专业配音录制而生的桌面工作台。</h1>
           <p class="lead">
             从章节接入、分句录制到分轨导出，把有声书与广播剧制作中的重复操作压缩到一次按键。
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/CrimeCarnival/YSMpro/releases/download/v2.1/YSMpro_v2.1.exe">下载 Windows 版</a>
-            <a class="button button-secondary" href="#workflow">查看工作流</a>
+            <a class="button button-primary" id="bundle" href="https://github.com/CrimeCarnival/YSMpro/releases/download/v2.3/YSMpro_v2.3.zip" download>下载完整 ZIP</a>
+            <a class="button button-secondary" href="#workflow">首次安装</a>
           </div>
+          <p>包含 Windows 客户端、油猴脚本及说明。在线下载需要 GitHub 私有仓库权限。</p>
         </div>
 
         <div class="hero-device" aria-label="有声喵 Pro 产品界面概览">
@@ -88,37 +89,37 @@
       </section>
 
       <section class="image-band">
-        <img src="../assets/splash.png" alt="有声喵 Pro 启动画面" />
+        <img src="../docs/v2.2/studio.png" alt="有声喵 Pro v2.2 候选版录音室，当前台词和录音波形" />
       </section>
 
       <section id="workflow" class="workflow">
         <div class="section-heading">
-          <p class="eyebrow">一条线完成制作</p>
-          <h2>录一句，存一句，下一句。</h2>
+          <p class="eyebrow">首次安装</p>
+          <h2>从安装到第一句录音</h2>
           <p>
-            面向长篇内容和多角色工程设计，减少查找文件、重命名、插入标记和反复导出的时间。
+            解压完整 ZIP，运行其中的 EXE。浏览器和工作台要在同一台电脑上运行。
           </p>
         </div>
         <div class="step-grid">
           <article>
             <span>01</span>
-            <h3>网页前端接入</h3>
-            <p>通过本地 WebSocket 接收章节、角色与台词信息，桌面端实时进入录制状态。</p>
+            <h3>导入脚本</h3>
+            <p>从浏览器扩展商店安装 Tampermonkey，在管理面板的实用工具中导入包内的 .user.js。</p>
           </article>
           <article>
             <span>02</span>
-            <h3>快捷键录制</h3>
-            <p>录制、播放、删除、撤回、保存和导出都能绑定快捷键，手不用离开键盘。</p>
+            <h3>连接工作台</h3>
+            <p>刷新有声喵阅读页，在剧本输送机中点击「连接本地录音台」。未出现面板时检查脚本和站点权限。</p>
           </article>
           <article>
             <span>03</span>
-            <h3>分句缓存</h3>
-            <p>每句录音写入缓存目录，保留当前制作进度，也便于后续调整与补录。</p>
+            <h3>推送章节</h3>
+            <p>点击「提取剧本并发送」，在工作台核对章节、台词数量和 CV。换章后重新推送。</p>
           </article>
           <article>
             <span>04</span>
-            <h3>带标记导出</h3>
-            <p>导出 WAV 时写入 cue/list 标记，章节与角色信息随音频进入后期流程。</p>
+            <h3>录制与交付</h3>
+            <p>选择麦克风，试录、回听并保存第一句。完成后导出 WAV，核对文件和章节标记。</p>
           </article>
         </div>
       </section>
@@ -149,7 +150,7 @@
           <p class="eyebrow">交付更顺手</p>
           <h2>自动命名，分轨输出，交给后期更清楚。</h2>
           <p>
-            支持 WAV 与 MP3 输出，默认采用“章节_角色_CV”的命名方式；合并导出时也能写入章节标记，减少后期整理成本。
+            支持 WAV 与 MP3 输出。新版按作品、角色和 CV 分轨，重名文件自动编号，合并前检查采样率。
           </p>
         </div>
         <div class="export-card" aria-label="导出格式示意">
@@ -175,7 +176,7 @@
       <img src="../assets/start.png" alt="" />
       <div>
         <strong>有声喵 Pro</strong>
-        <span>专业录音工作台 v2.1</span>
+        <span>专业录音工作台</span>
       </div>
       <a href="#top">回到顶部</a>
     </footer>

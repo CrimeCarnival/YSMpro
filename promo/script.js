@@ -1,4 +1,7 @@
 const nav = document.querySelector(".site-nav");
+if (location.protocol === "file:") {
+  document.querySelector("#bundle").href = "../dist/release-v2.3/YSMpro_v2.3.zip";
+}
 
 const updateNav = () => {
   nav.classList.toggle("is-scrolled", window.scrollY > 8);
